@@ -1,0 +1,1 @@
+Designed and implemented an automatic communication system for embedded control using the Controller Area Network (CAN) protocol. The project utilizes two LPC2129 microcontrollers to establish reliable, high-speed data exchange between electronic control units (ECUs).
